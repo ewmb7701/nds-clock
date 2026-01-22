@@ -1,0 +1,15 @@
+{
+  "name": "nds-clock",
+  "type": "module",
+  "author": {
+    "name": "Eric Brown",
+    "email": "ewmb.7701@gmail.com"
+  },
+  "license": "CC0-1.0",
+  "scripts": {
+    "start": "web-dev-server"
+  },
+  "devDependencies": {
+    "@web/dev-server": "^0.4.6"
+  }
+}
